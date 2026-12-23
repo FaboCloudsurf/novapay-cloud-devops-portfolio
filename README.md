@@ -1,4 +1,3 @@
-# novapay-cloud-devops-portfolio
 # NovaPay: AI-Agent-Driven Cloud Account Audit & Cost Mapping on AWS
 
 **Role:** Cloud & DevOps Engineer ¬∑ **Type:** hands-on engagement based on a real fintech scenario
